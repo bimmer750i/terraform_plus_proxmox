@@ -1,0 +1,3 @@
+node_address = "YOUR_REMOTE_NODE_ADDRESS"
+node_port = "YOUR_REMOTE_NODE_PORT"
+endpoint = "YOUR_REMOTE_ENDPOINT"

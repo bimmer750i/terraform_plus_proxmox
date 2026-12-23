@@ -1,0 +1,2 @@
+node_address = "YOUR_LOCAL_NODE_ADDRESS_HERE"
+endpoint = "YOUR_LOCAL_ENDPOINT_HERE"

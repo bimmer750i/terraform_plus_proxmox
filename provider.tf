@@ -8,7 +8,7 @@ terraform {
 }
 
 provider "proxmox" {
-  endpoint = "https://192.168.1.80:8006/"
+  endpoint = var.endpoint
   api_token = var.api_token
   insecure = true
   ssh {
@@ -17,6 +17,7 @@ provider "proxmox" {
     private_key = file(var.ssh_key_location)
     node {
       address = "192.168.1.80"
+      port = var.node_port
       name    = var.node_name
     }
   }

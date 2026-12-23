@@ -18,3 +18,13 @@ variable "node_name" {
 variable "node_address" {
   description = "A variable for node address"
 }
+
+variable "endpoint" {
+  description = "A variable for proxmox api endpoint"
+}
+
+variable "node_port" {
+  description = "A variable for definition of ssh connection port"
+  default = 22
+}
+

@@ -2,3 +2,5 @@
 secrets.auto.tfvars
 terraform.tfstate*
 .idea/
+envs/local/local.tfvars
+envs/remote/remote.tfvars
