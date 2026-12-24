@@ -2,7 +2,7 @@
 hostname: ${hostname}
 users:
   - default
-  - name: nginx
+  - name: ${hostname}
     lock_passwd: true
     groups: sudo
     ssh_authorized_keys:

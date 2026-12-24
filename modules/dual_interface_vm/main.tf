@@ -1,4 +1,4 @@
-resource "proxmox_virtual_environment_vm" "nginx_vm" {
+resource "proxmox_virtual_environment_vm" "dual_interface_vm" {
   node_name = var.node_name
   stop_on_destroy = true
 

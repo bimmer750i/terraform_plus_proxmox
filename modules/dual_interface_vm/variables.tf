@@ -9,7 +9,7 @@ variable "disk_file_id" {
   description = "Disk id (like qcow2, img) to import to this VM. Usually looks like proxmox_download_file.disk_image_name.id"
 }
 variable "network_config" {
-  description = <<EOF
+  description = <<-EOF
   Network config:
   outer_address ( string like 192.168.1.2/24)
   outer_address_gateway (string like 192.168.1.1)

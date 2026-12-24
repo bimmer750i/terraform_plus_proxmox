@@ -6,3 +6,4 @@ variable "node_name" {
 variable "network_name" {
   description = "A name for your network interface"
 }
+variable "address" {}

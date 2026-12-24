@@ -1,0 +1,15 @@
+Host jumphost
+   Hostname 192.168.1.71
+   User jumper
+   IdentityFile ./ssh/jumphost/jumphost
+   IdentitiesOnly yes
+   ServerAliveInterval 30
+   ServerAliveCountMax 500
+Host app
+   Hostname 192.168.2.4
+   User app
+   IdentityFile ./ssh/app/app
+   ProxyJump jumphost
+   IdentitiesOnly yes
+   ServerAliveInterval 30
+   ServerAliveCountMax 500
