@@ -16,7 +16,7 @@ provider "proxmox" {
     username = "terraform"
     private_key = file(var.ssh_key_location)
     node {
-      address = "192.168.1.80"
+      address = var.node_address
       port = var.node_port
       name    = var.node_name
     }

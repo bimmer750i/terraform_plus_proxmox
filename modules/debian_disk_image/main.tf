@@ -9,7 +9,7 @@ resource "proxmox_download_file" "debian_disk_image" {
   checksum_algorithm = "sha512"
 
   lifecycle {
-    prevent_destroy = false
+    prevent_destroy = true
   }
 
 }
