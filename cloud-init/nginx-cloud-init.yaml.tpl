@@ -2,7 +2,7 @@
 hostname: ${hostname}
 users:
   - default
-  - name: ${hostname}
+  - name: ${user}
     lock_passwd: true
     groups: sudo
     ssh_authorized_keys:
@@ -13,5 +13,9 @@ users:
 package_update: true
 packages:
   - nginx
+  - ufw
 runcmd:
+  - ufw allow 22/tcp
+  - ufw allow 80/tcp
+  - ufw enable
   - systemctl enable --now nginx

@@ -4,7 +4,7 @@ groups:
   - docker
 users:
   - default
-  - name: ${hostname}
+  - name: ${user}
     lock_passwd: true
     groups: sudo, docker
     ssh_authorized_keys:
@@ -13,6 +13,8 @@ users:
     shell: /bin/bash
 
 package_update: true
+packages:
+  - ufw
 
 runcmd:
   - install -m 0755 -d /etc/apt/keyrings
@@ -23,3 +25,5 @@ runcmd:
   - apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
   - systemctl enable --now docker
   - usermod -aG docker ${hostname}
+  - ufw allow 22/tcp
+  - ufw enable

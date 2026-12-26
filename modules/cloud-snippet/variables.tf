@@ -8,7 +8,7 @@ variable "user_data" {
 }
 
 variable "cloud_init_file_name" {
-  description = "A vaiable for defining cloud-init file name"
+  description = "A variable for defining cloud-init file name"
 }
 
 output "cloud-snippet-id" {

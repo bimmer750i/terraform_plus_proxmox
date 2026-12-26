@@ -2,7 +2,7 @@
 hostname: ${hostname}
 users:
   - default
-  - name: ${hostname}
+  - name: ${user}
     lock_passwd: true
     groups: sudo
     ssh_authorized_keys:
@@ -11,3 +11,8 @@ users:
     shell: /bin/bash
 
 package_update: true
+packages:
+  - ufw
+runcmd:
+  - ufw allow 22/tcp
+  - ufw enable
