@@ -34,6 +34,6 @@ module "db-cloud-snippet" {
   user_data            = templatefile("./cloud-init/db-cloud-init.yaml.tpl", {
     user = "postgres_user",
     hostname = "postgres",
-    ssh_public_key = trimspace(file("./ssh/app/app.pub"))
+    ssh_public_key = trimspace(file("./ssh/db/db.pub"))
   })
 }
